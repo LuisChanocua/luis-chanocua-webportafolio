@@ -1,0 +1,33 @@
+ :root {
+        --primary: #111111;
+        --secondary: #f8f8f8;
+        --accent: #6c63ff;
+        --text: #333333;
+        --text-light: #777777;
+        --background: #ffffff;
+        --transition: all 0.3s ease;
+      }
+      
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      
+      html {
+        scroll-behavior: smooth;
+      }
+      
+      body {
+        font-family: 'Space Grotesk', sans-serif;
+        color: var(--text);
+        background-color: var(--background);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+      
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      
